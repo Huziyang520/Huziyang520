@@ -1,0 +1,48 @@
+name: Update stat badges
+
+on:
+  schedule:
+    # 每 6 小时刷新一次（UTC 00:23 / 06:23 / 12:23 / 18:23）
+    - cron: "23 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stat-badges
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Recompute badges
+        env:
+          GH_USER: Huziyang520
+          MR_USER: Huziyang520
+          CF_USERNAME: Huziyang520
+          MC_AUTHOR: https://www.mcmod.cn/author/40895.html
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_badges.py
+
+      - name: Commit badge updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "No badge changes."
+          else
+            git commit -m "chore: update stat badges [skip ci]"
+            git push
+          fi
