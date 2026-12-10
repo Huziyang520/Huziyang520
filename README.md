@@ -9,10 +9,10 @@ Minecraft 模组作者 · 客户端体验 / 服务端工具 / 模组联动
 [![MC百科](https://img.shields.io/badge/MC%E7%99%BE%E7%A7%91-Huziyang520-4B6773)](https://www.mcmod.cn/author/40895.html)
 [![备用反馈](https://img.shields.io/badge/%E5%A4%87%E7%94%A8%E5%8F%8D%E9%A6%88-issue.mengcai.online-2ea44f?logo=github&logoColor=white)](https://issue.mengcai.online/)
 
-[![CurseForge](https://img.shields.io/badge/CurseForge-72.8K-F16436?logo=curseforge&logoColor=white)](https://www.curseforge.com/members/huziyang520/projects)
+[![CurseForge](https://img.shields.io/badge/CurseForge-74K-F16436?logo=curseforge&logoColor=white)](https://www.curseforge.com/members/huziyang520/projects)
 [![Modrinth](https://img.shields.io/badge/Modrinth-21.1K-00AF5C?logo=modrinth&logoColor=white)](https://modrinth.com/user/Huziyang520)
-[![MC百科 浏览量](https://img.shields.io/badge/MC%E7%99%BE%E7%A7%91%20%E6%B5%8F%E8%A7%88%E9%87%8F-61.5K-4B6773)](https://www.mcmod.cn/author/40895.html)
-[![GitHub 下载](https://img.shields.io/badge/GitHub%20%E4%B8%8B%E8%BD%BD-942-181717?logo=github&logoColor=white)](https://github.com/Huziyang520)
+[![MC百科 浏览量](https://img.shields.io/badge/MC%E7%99%BE%E7%A7%91%20%E6%B5%8F%E8%A7%88%E9%87%8F-61.9K-4B6773)](https://www.mcmod.cn/author/40895.html)
+[![GitHub 下载](https://img.shields.io/badge/GitHub%20%E4%B8%8B%E8%BD%BD-955-181717?logo=github&logoColor=white)](https://github.com/Huziyang520)
 
 </div>
 
